@@ -641,6 +641,9 @@ img { max-width: 100%; display: block; }
 .footer__meta { font-size: 14.5px; }
 .footer__sep { color: var(--gold); margin-inline: 8px; }
 .footer__copy { margin-top: 16px; font-size: 13px; color: #76706552; color: #76706a; }
+.footer__links { margin-top: 10px; font-size: 13px; }
+.footer__links a { color: #b8b0a2; text-decoration: underline; text-underline-offset: 3px; transition: color .2s var(--ease); }
+.footer__links a:hover { color: var(--gold-soft); }
 
 /* =========================================================
    FLOATING WHATSAPP
